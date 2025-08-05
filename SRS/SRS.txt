@@ -1,0 +1,6 @@
+A Social media website
+
+User registration (User image (AWS S3))
+User Login (Via 3rd party websites, 2FA)
+Feed (Indexing, Cashing, Real-time using socket)
+
